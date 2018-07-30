@@ -1,7 +1,7 @@
 <h1>Livros usados SAP Press (Excelente estado!) à venda</h1>
 Estou diminuindo minha estante de livros. Por isso, os livros da SAP Press abaixo estão usados, em ótimo estado e à venda!
 
-Os links abaixo direcionam diretamente para a minha loja na Amazon e você pode fazer sua compra por lá mesmo.
+Os links abaixo direcionam diretamente para a minha loja na Amazon ou Mercado Livre, você pode fazer sua compra por lá mesmo.
 
 
 * [Archiving SAP Data - Practical Guide](https://produto.mercadolivre.com.br/MLB-1075478051-livro-archiving-sap-data-practical-guide-_JM)
