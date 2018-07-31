@@ -24,7 +24,7 @@ Os links abaixo direcionam diretamente para a minha loja no Mercado Livre, e voc
 * [SAP Performance versão 7](https://produto.mercadolivre.com.br/MLB-1075518621-sap-performance-optimization-guide-7th-edition-sap-press-_JM)
 * [SAP Performance versão 8](https://produto.mercadolivre.com.br/MLB-1075518809-sap-performance-optimization-guide-analyzing-and-tuning-sap-_JM)
 * [SAP Solution Manager - Practical Guide](https://produto.mercadolivre.com.br/MLB-1075518924-sap-solution-managerpractical-guide-_JM)
-* [SAP Solution Manager for SAP S/4HANA The Comprehensive Guide](https://produto.mercadolivre.com.br/MLB-1075500477-sap-solution-manager-for-sap-s4hana-_JM)
+* _SAP Solution Manager for SAP S/4HANA The Comprehensive Guide_ - Vendido
 * [The SAP Project More Than a Survival Guide](https://produto.mercadolivre.com.br/MLB-1075514306-the-sap-project-more-than-a-survival-guide-_JM)
 * [Upgrading SAP The Comprehensive Guide](https://produto.mercadolivre.com.br/MLB-1075518325-upgrading-sap-the-comprehensive-guide-_JM)
 
