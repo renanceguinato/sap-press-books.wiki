@@ -22,7 +22,7 @@ Os links abaixo direcionam diretamente para a minha loja no Mercado Livre, e voc
 * [SAP Hybris Commerce, Marketing, Sales, Service, and Revenue with SAP](https://produto.mercadolivre.com.br/MLB-1075522072-sap-hybris-commerce-marketing-sales-service-and-revenue-_JM)
 * [SAP Netweaver AS ABAP - System Administration](https://produto.mercadolivre.com.br/MLB-1075510397-sap-netweaver-as-abapsystem-administration-_JM)
 * [SAP Performance versão 7](https://produto.mercadolivre.com.br/MLB-1075518621-sap-performance-optimization-guide-7th-edition-sap-press-_JM)
-* [SAP Performance versão 8](https://produto.mercadolivre.com.br/MLB-1075518809-sap-performance-optimization-guide-analyzing-and-tuning-sap-_JM)
+* _SAP Performance versão 8_ - Vendido
 * [SAP Solution Manager - Practical Guide](https://produto.mercadolivre.com.br/MLB-1075518924-sap-solution-managerpractical-guide-_JM)
 * _SAP Solution Manager for SAP S/4HANA The Comprehensive Guide_ - Vendido
 * [The SAP Project More Than a Survival Guide](https://produto.mercadolivre.com.br/MLB-1075514306-the-sap-project-more-than-a-survival-guide-_JM)
