@@ -26,7 +26,7 @@ Os links abaixo direcionam diretamente para a minha loja no Mercado Livre, e voc
 * [SAP Solution Manager - Practical Guide](https://produto.mercadolivre.com.br/MLB-1075518924-sap-solution-managerpractical-guide-_JM)
 * _SAP Solution Manager for SAP S/4HANA The Comprehensive Guide_ - Vendido
 * [The SAP Project More Than a Survival Guide](https://produto.mercadolivre.com.br/MLB-1075514306-the-sap-project-more-than-a-survival-guide-_JM)
-* [Upgrading SAP The Comprehensive Guide](https://produto.mercadolivre.com.br/MLB-1075518325-upgrading-sap-the-comprehensive-guide-_JM)
+* _Upgrading SAP The Comprehensive Guide_  - Vendido
 
 
 Divulgue para os amigos e colegas!
